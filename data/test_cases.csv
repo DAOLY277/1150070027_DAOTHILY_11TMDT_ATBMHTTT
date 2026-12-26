@@ -1,0 +1,9 @@
+test_id,category,input,expected_vulnerable,expected_secure
+TC01,normal,Dell,1,1
+TC02,normal,Laptop,2,2
+TC03,normal,Samsung,1,1
+TC04,normal,NotFound123,0,0
+TC05,sql_injection,' OR 1=1 -- ,5,0
+TC06,sql_wildcard,%,5,0
+TC07,sql_wildcard,_,5,0
+TC08,normal,Asus,1,1

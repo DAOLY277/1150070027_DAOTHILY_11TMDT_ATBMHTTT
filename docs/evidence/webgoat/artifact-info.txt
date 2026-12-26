@@ -1,0 +1,7 @@
+﻿
+
+Name   : webgoat-2026.4.jar
+Length : 160523398
+
+
+

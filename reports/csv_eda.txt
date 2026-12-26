@@ -1,0 +1,34 @@
+DT066 SECURITY PROJECT - CSV EDA
+======================================
+Dataset: data\test_cases.csv
+Total test cases: 8
+
+Test cases by category:
+  normal: 5
+  sql_injection: 1
+  sql_wildcard: 2
+
+Input length:
+  Minimum: 1
+  Maximum: 11
+  Average: 5.62
+
+Blank required fields:
+  category: 0
+  expected_secure: 0
+  expected_vulnerable: 0
+  input: 0
+  test_id: 0
+
+Expected results - vulnerable:
+  0: 1
+  1: 3
+  2: 1
+  5: 3
+
+Expected results - secure:
+  0: 4
+  1: 3
+  2: 1
+
+Note: Dataset statistics only; not actual test pass rates.

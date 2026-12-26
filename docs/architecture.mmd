@@ -1,0 +1,32 @@
+﻿flowchart TB
+    U["User / Web Browser"]
+
+    subgraph B1["TB1: Browser to Application"]
+        V["Vulnerable Flask<br/>Port 5000"]
+        S["Secure Flask<br/>Port 5001"]
+    end
+
+    subgraph B2["TB2: Application to Database"]
+        DB[("MySQL Database<br/>products table")]
+    end
+
+    subgraph B3["TB3: Testing Boundary"]
+        CSV["data/test_cases.csv"]
+        PY["pytest Test Suite"]
+        R["reports/"]
+    end
+
+    ENV[".env - Database Configuration"]
+
+    U --> V
+    U --> S
+    V -->|"SQL string concatenation"| DB
+    S -->|"Parameterized SQL"| DB
+    ENV -.-> V
+    ENV -.-> S
+    CSV --> PY
+    PY --> V
+    PY --> S
+    V --> PY
+    S --> PY
+    PY --> R

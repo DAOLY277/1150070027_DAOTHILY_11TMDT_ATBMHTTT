@@ -1,0 +1,57 @@
+﻿BAO CAO DANH GIA KET QUA KIEM THU
+=================================
+
+1. KIEM THU TU DONG
+- Lan 1: 25 passed, 3.07 giay
+- Lan 2: 25 passed, 3.30 giay
+- Lan 3: 25 passed, 3.33 giay
+- Tong luot thuc thi: 75/75 test-luot dat
+- Thoi gian trung binh: 3.23 giay
+
+2. CODE COVERAGE
+- database.py: 37%
+- secure.py: 95%
+- vulnerable.py: 86%
+- Tong Coverage duoc bao cao: 74%
+- Canh bao: module app chua duoc import khi do Coverage.
+- Bao cao HTML: reports/coverage_html
+
+3. SQL INJECTION TEST
+- test_03_detect_sql_injection: PASS
+- test_04_secure_blocks_injection: PASS
+- test_05_compare_versions: PASS
+- Attack Test Pass Rate cua 3 test tren: 3/3 = 100%
+
+4. LATENCY
+Vulnerable:
+- Requests: 30
+- Average: 120.15 ms
+- Median: 119.30 ms
+- Min: 113.28 ms
+- Max: 142.23 ms
+
+Secure:
+- Requests: 30
+- Average: 116.45 ms
+- Median: 115.97 ms
+- Min: 113.29 ms
+- Max: 121.55 ms
+
+5. NHAN XET VA HAN CHE
+- Ca ba lan chay bo test deu dat 25/25.
+- Secure.py co Coverage cao nhat trong cac module duoc bao cao.
+- database.py can duoc kiem thu bo sung.
+- app.py duoc do Coverage rieng, dat 50%; ket qua khong gop truc tiep vao tong Coverage 74%.
+- Latency duoc do bang Flask test client, chua phai do mang thuc te.
+- Ket qua SQL Injection chi xac nhan cac kich ban da kiem thu.
+
+
+6. BO SUNG COVERAGE RIENG CHO app.py
+- HTTP status khi truy cap trang chu: 200
+- Statements duoc ghi nhan: 16
+- Statements chua thuc thi: 8
+- Coverage rieng app.py: 50%
+- Bao cao HTML: reports/app_coverage_html
+- Luu y: Ket qua nay duoc do rieng, khong cong truc tiep vao tong Coverage 74% cua cac module khac.
+
+

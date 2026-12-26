@@ -1,0 +1,52 @@
+mysql> CREATE DATABASE dt066_rebuild CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+Query OK, 1 row affected (0.02 sec)
+
+mysql> USE dt066_rebuild;
+Database changed
+mysql> source sql/schema.sql
+Query OK, 0 rows affected (0.03 sec)
+
+mysql> source sql/seed.sql
+Query OK, 0 rows affected (0.00 sec)
+
+Query OK, 1 row affected (0.01 sec)
+
+Query OK, 1 row affected (0.00 sec)
+
+Query OK, 1 row affected (0.00 sec)
+
+Query OK, 1 row affected (0.00 sec)
+
+Query OK, 1 row affected (0.00 sec)
+
+Query OK, 0 rows affected (0.00 sec)
+
+mysql> SELECT DATABASE();
++---------------+
+| DATABASE()    |
++---------------+
+| dt066_rebuild |
++---------------+
+1 row in set (0.00 sec)
+
+mysql> SELECT COUNT(*) AS product_count FROM products;
++---------------+
+| product_count |
++---------------+
+|             5 |
++---------------+
+1 row in set (0.00 sec)
+
+mysql> SELECT id, name, price, quantity FROM products ORDER BY id;
++----+------------------+-------------+----------+
+| id | name             | price       | quantity |
++----+------------------+-------------+----------+
+|  1 | Laptop Dell      | 15000000.00 |       10 |
+|  2 | Laptop Asus      | 12000000.00 |       15 |
+|  3 | Chuot Logitech   |   350000.00 |       30 |
+|  4 | Ban phim co      |   900000.00 |       20 |
+|  5 | Man hinh Samsung |  3500000.00 |        8 |
++----+------------------+-------------+----------+
+5 rows in set (0.00 sec)
+
+mysql> notee

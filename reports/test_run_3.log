@@ -1,0 +1,36 @@
+﻿============================= test session starts =============================
+platform win32 -- Python 3.12.7, pytest-9.1.1, pluggy-1.6.0 -- C:\An toàn thông tin\DT066_Security_Project\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: C:\An toàn thông tin\DT066_Security_Project
+configfile: pytest.ini
+testpaths: tests
+plugins: cov-7.1.0
+collecting ... collected 25 items
+
+tests/test_csv.py::test_vulnerable_csv[TC01] PASSED                      [  4%]
+tests/test_csv.py::test_vulnerable_csv[TC02] PASSED                      [  8%]
+tests/test_csv.py::test_vulnerable_csv[TC03] PASSED                      [ 12%]
+tests/test_csv.py::test_vulnerable_csv[TC04] PASSED                      [ 16%]
+tests/test_csv.py::test_vulnerable_csv[TC05] PASSED                      [ 20%]
+tests/test_csv.py::test_vulnerable_csv[TC06] PASSED                      [ 24%]
+tests/test_csv.py::test_vulnerable_csv[TC07] PASSED                      [ 28%]
+tests/test_csv.py::test_vulnerable_csv[TC08] PASSED                      [ 32%]
+tests/test_csv.py::test_secure_csv[TC01] PASSED                          [ 36%]
+tests/test_csv.py::test_secure_csv[TC02] PASSED                          [ 40%]
+tests/test_csv.py::test_secure_csv[TC03] PASSED                          [ 44%]
+tests/test_csv.py::test_secure_csv[TC04] PASSED                          [ 48%]
+tests/test_csv.py::test_secure_csv[TC05] PASSED                          [ 52%]
+tests/test_csv.py::test_secure_csv[TC06] PASSED                          [ 56%]
+tests/test_csv.py::test_secure_csv[TC07] PASSED                          [ 60%]
+tests/test_csv.py::test_secure_csv[TC08] PASSED                          [ 64%]
+tests/test_security.py::test_01_vulnerable_normal PASSED                 [ 68%]
+tests/test_security.py::test_02_secure_normal PASSED                     [ 72%]
+tests/test_security.py::test_03_detect_sql_injection PASSED              [ 76%]
+tests/test_security.py::test_04_secure_blocks_injection PASSED           [ 80%]
+tests/test_security.py::test_05_compare_versions PASSED                  [ 84%]
+tests/test_security.py::test_06_secure_input_validation PASSED           [ 88%]
+tests/test_security.py::test_07_secure_input_boundaries[99-200] PASSED   [ 92%]
+tests/test_security.py::test_07_secure_input_boundaries[100-200] PASSED  [ 96%]
+tests/test_security.py::test_07_secure_input_boundaries[101-400] PASSED  [100%]
+
+============================= 25 passed in 3.33s ==============================

@@ -1,0 +1,8 @@
+﻿
+
+Algorithm : SHA256
+Hash      : 846DD1D60692558FCAB42627E561DB2DD22D49FED1EEAC68B6CBEA088BF13E00
+Path      : C:\An toàn thông tin\DT066_Security_Project\webgoat\webgoat-2026.4.jar
+
+
+
